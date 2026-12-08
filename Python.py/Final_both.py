@@ -21,8 +21,8 @@ BAUD_RATE = 9600
 # ==========================================
 # TELEGRAM CONFIGURATION
 # ==========================================
-TELEGRAM_BOT_TOKEN = "8642920036:AAGpQb4sEV_KU6uAtnzNmoZpbbMLh8K3HX4"
-TELEGRAM_CHAT_ID = "5571294937"
+TELEGRAM_BOT_TOKEN = "your token"
+TELEGRAM_CHAT_ID = "your chat id"
 ENABLE_TELEGRAM = True
 
 signal_queue = queue.Queue()
